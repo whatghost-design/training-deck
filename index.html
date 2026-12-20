@@ -171,6 +171,8 @@ b,strong{color:var(--ink);font-weight:700}
 /* 跳到實際 Notion 頁面的按鈕 */
 .golive{position:absolute;top:32px;right:120px;z-index:5;display:inline-flex;align-items:center;gap:10px;font:700 20px/1 var(--sans);color:#fff;background:var(--orange);border-radius:999px;padding:13px 24px;text-decoration:none;cursor:pointer;transition:opacity .3s}
 .golive:hover{opacity:.85}
+.entries .en{position:relative}
+.golive.in{top:28px;right:28px;font-size:18px;padding:11px 20px}
 
 /* 頁碼、進度條 */
 #progress{position:absolute;left:0;bottom:0;height:4px;background:var(--ink);transition:width .5s var(--ease);z-index:10}
@@ -1433,6 +1435,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 6 個檔案資料庫：5 個彼此串連，文件獨立 -->
 <section data-p="12" class="slide fixed" data-steps="9" data-start="2">
+  <a class="golive" href="https://app.notion.com/p/c0257b8f44618373b09801c5a61f143d" target="_blank" rel="noopener noreferrer">開啟單位頁面<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">01</span>Notion 系統的基本邏輯</div>
   <h2>6 個檔案資料庫：5 個串連，文件獨立</h2>
   <div class="fbody">
@@ -1632,6 +1635,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 2.2 -->
 <section data-p="20" class="slide center subsec">
+  <a class="golive" href="https://app.notion.com/p/75657b8f446182d2882c8104b66b1cd8" target="_blank" rel="noopener noreferrer">開啟權限管理頁<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">02</span>管理員的基本操作</div>
   <div class="big">2.2</div>
   <h1>管理權限</h1>
@@ -1750,7 +1754,6 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 實際畫面：權限管理 -->
 <section data-p="25" class="slide fixed">
-  <a class="golive" href="https://app.notion.com/p/75657b8f446182d2882c8104b66b1cd8" target="_blank" rel="noopener noreferrer">開啟權限管理頁<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">02</span>管理員的基本操作<span class="sep"></span>2.2 管理權限</div>
   <h2>實際畫面：權限管理</h2>
   <div class="fbody">
@@ -1805,6 +1808,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
     <div class="entries">
       <div class="en">
         <h3>單位頁面</h3>
+        <a class="golive in" href="https://app.notion.com/p/c0257b8f44618373b09801c5a61f143d" target="_blank" rel="noopener noreferrer">開啟頁面<span aria-hidden="true">↗</span></a>
         <div class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新增專案</div>
         <div class="rec" data-in="1">
           <p><span>負責單位</span><span class="auto">自動填入</span></p>
@@ -1815,6 +1819,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
       </div>
       <div class="en">
         <h3>主管頁面</h3>
+        <a class="golive in" href="https://app.notion.com/p/38657b8f4461820ebf570158d5294b13" target="_blank" rel="noopener noreferrer">開啟頁面<span aria-hidden="true">↗</span></a>
         <div class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新增專案</div>
         <div class="rec" data-in="2">
           <p><span>負責單位</span><span class="self">自己填寫</span></p>
