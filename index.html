@@ -168,6 +168,9 @@ b,strong{color:var(--ink);font-weight:700}
 /* 結尾 */
 .home{margin-top:48px;display:inline-flex;align-items:center;gap:12px;font:500 22px var(--sans);color:var(--ink);background:var(--soft);border:none;border-radius:999px;padding:14px 28px;cursor:pointer;transition:background .3s}
 .home:hover{background:var(--line)}
+/* 跳到實際 Notion 頁面的按鈕 */
+.golive{position:absolute;top:32px;right:120px;z-index:5;display:inline-flex;align-items:center;gap:10px;font:700 20px/1 var(--sans);color:#fff;background:var(--orange);border-radius:999px;padding:13px 24px;text-decoration:none;cursor:pointer;transition:opacity .3s}
+.golive:hover{opacity:.85}
 
 /* 頁碼、進度條 */
 #progress{position:absolute;left:0;bottom:0;height:4px;background:var(--ink);transition:width .5s var(--ease);z-index:10}
@@ -1237,6 +1240,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 公司大廳：全公司共用的入口 -->
 <section data-p="5" class="slide fixed">
+  <a class="golive" href="https://app.notion.com/p/3f757b8f446180369ddfe9a1ab12ac57" target="_blank" rel="noopener noreferrer">開啟公司大廳<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">01</span>Notion 系統的基本邏輯</div>
   <h2>公司大廳：全公司共用的入口</h2>
   <p class="lead2">看公告、查 Wiki、進到各處室，都可以從這裡開始</p>
@@ -1255,6 +1259,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 處室首頁：進到自己單位的入口 -->
 <section data-p="6" class="slide fixed">
+  <a class="golive" href="https://app.notion.com/p/4b557b8f446182a3bced01bd38180728" target="_blank" rel="noopener noreferrer">開啟處室首頁<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">01</span>Notion 系統的基本邏輯</div>
   <h2>處室首頁：進到自己單位的入口</h2>
   <p class="lead2">從公司大廳進來後，再從這裡進到自己的頁面</p>
@@ -1321,6 +1326,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 公司 Wiki：全公司的基本資料 -->
 <section data-p="8" class="slide fixed" data-enter="expandw" data-exit="shrinkw">
+  <a class="golive" href="https://app.notion.com/p/43857b8f446180f99ff7f7dc8df6df14" target="_blank" rel="noopener noreferrer">開啟公司 Wiki<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">01</span>Notion 系統的基本邏輯</div>
   <h2>公司 Wiki：全公司的基本資料都在這裡</h2>
   <p class="lead2">遇到問題時，能快速找到答案，減少重複溝通和重工</p>
@@ -1387,6 +1393,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 單位頁面的內容 -->
 <section data-p="10" class="slide fixed" data-enter="slide" data-exit="left">
+  <a class="golive" href="https://app.notion.com/p/10a57b8f446182b4b1be011718065135" target="_blank" rel="noopener noreferrer">開啟單位頁面<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">01</span>Notion 系統的基本邏輯</div>
   <h2>單位頁面的內容</h2>
   <div class="fbody">
@@ -1406,6 +1413,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 主管儀表板的內容 -->
 <section data-p="11" class="slide fixed" data-enter="slide" data-exit="shrinku">
+  <a class="golive" href="https://app.notion.com/p/94857b8f446182ee96cc014f9a0dacca" target="_blank" rel="noopener noreferrer">開啟主管頁面<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">01</span>Notion 系統的基本邏輯</div>
   <h2>主管儀表板的內容</h2>
   <p class="lead2">主管要看的資料多，所以用圖表呈現</p>
@@ -1605,6 +1613,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 管理員頁面 -->
 <section data-p="19" class="slide fixed">
+  <a class="golive" href="https://app.notion.com/p/d3657b8f446182f3a1b601d781aa05a9" target="_blank" rel="noopener noreferrer">開啟管理員頁面<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">02</span>管理員的基本操作<span class="sep"></span>2.1 管理員頁面簡介</div>
   <h2>管理員頁面</h2>
   <div class="fbody">
@@ -1741,6 +1750,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
 
 <!-- 實際畫面：權限管理 -->
 <section data-p="25" class="slide fixed">
+  <a class="golive" href="https://app.notion.com/p/75657b8f446182d2882c8104b66b1cd8" target="_blank" rel="noopener noreferrer">開啟權限管理頁<span aria-hidden="true">↗</span></a>
   <div class="eyebrow"><span class="en">02</span>管理員的基本操作<span class="sep"></span>2.2 管理權限</div>
   <h2>實際畫面：權限管理</h2>
   <div class="fbody">
@@ -2126,7 +2136,7 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
     if (/^[0-9]$/.test(e.key)) return showTyped((typed + e.key).slice(-2));
     if (typed && e.key === 'Enter') { e.preventDefault(); const k = String(+typed); showTyped(''); return goTo(k); }
     // 用 Tab 選到按鈕時，Enter／空白鍵是按下按鈕，不要換頁
-    if (document.activeElement.tagName === 'BUTTON' && ['Enter', ' '].includes(e.key)) return;
+    if (['BUTTON', 'A'].includes(document.activeElement.tagName) && ['Enter', ' '].includes(e.key)) return;
     if (['ArrowRight', 'ArrowDown', ' ', 'PageDown', 'Enter'].includes(e.key)) { e.preventDefault(); next(); }
     else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); prev(); }
     else if (e.key === 'Home') goHome();
@@ -2137,6 +2147,9 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
   });
   addEventListener('click', e => {
     if (e.target.closest('.scroller')) return;
+    // 開啟 Notion 頁面的按鈕：只開連結，不換頁
+    const live = e.target.closest('.golive');
+    if (live) return live.blur();
     const btn = e.target.closest('button');
     if (btn) btn.blur();
     if (e.target.closest('[data-home]')) return goHome();
