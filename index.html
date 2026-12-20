@@ -171,6 +171,9 @@ b,strong{color:var(--ink);font-weight:700}
 /* 跳到實際 Notion 頁面的按鈕 */
 .golive{position:absolute;top:32px;right:120px;z-index:5;display:inline-flex;align-items:center;gap:10px;font:700 20px/1 var(--sans);color:#fff;background:var(--orange);border-radius:999px;padding:13px 24px;text-decoration:none;cursor:pointer;transition:opacity .3s}
 .golive:hover{opacity:.85}
+/* 換頁順暢：前後頁先在背景畫好，換頁時不用臨時解碼截圖 */
+.slide.on,.slide.was,.slide.near{will-change:opacity}
+.slide.near:not(.on){visibility:visible;opacity:.001;pointer-events:none}
 .report{display:grid;grid-template-columns:560px 1fr;gap:64px;align-items:center}
 .report figure{margin:0}
 .report .pic{position:relative;border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -181,7 +184,7 @@ b,strong{color:var(--ink);font-weight:700}
 .golive.in{top:28px;right:28px;font-size:18px;padding:11px 20px}
 
 /* 頁碼、進度條 */
-#progress{position:absolute;left:0;bottom:0;height:4px;background:var(--ink);transition:width .5s var(--ease);z-index:10}
+#progress{position:absolute;left:0;bottom:0;height:4px;background:var(--ink);width:100%;transform:translateX(-100%);transition:transform .5s var(--ease);z-index:10}
 #counter{position:absolute;right:48px;bottom:30px;font-family:var(--mono);font-size:20px;color:var(--ink-2);z-index:10;letter-spacing:.06em}
 #counter .t{color:var(--ink-3)}
 #counter.dark{color:#fff}
@@ -2083,6 +2086,18 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
     stage.style.transform = `translate(-50%,-50%) scale(${s})`;
   }
 
+  // 等目前的換頁動畫跑完，再準備前後頁，避免兩件事搶在一起
+  let nearTimer;
+  function prepare() {
+    clearTimeout(nearTimer);
+    nearTimer = setTimeout(() => slides.forEach((x, i) => {
+      const near = Math.abs(i - si) === 1;
+      x.classList.toggle('near', near);
+      // 下一頁有切換圖片的話，第一張也先備好
+      if (near && i > si) x.querySelectorAll('[data-at]').forEach(el => el.classList.toggle('shown', el.dataset.at.split(',').map(Number).includes(start(i))));
+    }), 700);
+  }
+
   function render() {
     slides.forEach((s, i) => s.classList.toggle('on', i === si));
     const s = slides[si];
@@ -2100,7 +2115,8 @@ body[data-dir="b"] .slide.on[data-exit="shrinku"]{transform-origin:330px 575px;a
       });
       g.classList.toggle('focusing', any);
     });
-    prog.style.width = ((si + 1) / slides.length * 100) + '%';
+    prog.style.transform = 'translateX(' + ((si + 1) / slides.length - 1) * 100 + '%)';
+    prepare();
     // 每一頁都編號
     counter.innerHTML = s.dataset.p ? 'P' + s.dataset.p.padStart(2, '0') + '<span class="t"> / ' + total + '</span>' : '';
     counter.classList.toggle('dark', s.classList.contains('section'));
